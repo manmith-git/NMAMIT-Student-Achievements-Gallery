@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NMAMIT Student Achievements Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top">
+      <header class="site-header">
+      <img src="nitte-logo.png" alt="" />
+      <div>
+        <h1>NMAMIT Student Achievements Gallery</h1>
+        <p class="subtitle">
+          Showcasing awards, projects and research by NMAMIT students.
+        </p>
+      </div>
+    </header>
+    </div>
+    
+
+    <main class="container">
+      <section class="controls" aria-label="Gallery controls">
+        <div class="filters" role="toolbar" aria-label="Filter by category">
+          <button class="filter-btn active" data-category="All">All</button>
+          <button class="filter-btn" data-category="Sports">Sports</button>
+          <button class="filter-btn" data-category="Academics">Academics</button>
+          <button class="filter-btn" data-category="Research">Research</button>
+        </div>
+
+        <div class="search">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search title, student or year..."
+            aria-label="Search achievements"
+          />
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery" aria-live="polite">
+         <!-- Cards will be injected here  -->
+      </section>
+    </main>
+
+    <!-- Modal for detail view -->
+    <div
+      id="modal"
+      class="modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="modal-content" role="document">
+        <button id="modalClose" class="modal-close" aria-label="Close details">
+          &times;
+        </button>
+        <img id="modalImg" alt="" class="modal-img" />
+        <div class="modal-body">
+          <h2 id="modalTitle"></h2>
+          <p class="meta">
+            <strong>Student:</strong> <span id="modalStudent"></span> •
+            <strong>Category:</strong> <span id="modalCategory"></span> •
+            <strong>Year:</strong> <span id="modalYear"></span>
+          </p>
+          <p id="modalDesc"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

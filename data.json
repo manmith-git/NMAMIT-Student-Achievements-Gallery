@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Intercollege Football Champion",
+    "student": "Bob alice",
+    "category": "Sports",
+    "year": 2025,
+    "description": "Captain of the football team that won the intercollege tournament.",
+    "image": "img/football.jpg"
+  },
+  {
+    "id": 2,
+    "title": "AI Research Paper Published",
+    "student": "vinyas sharma",
+    "category": "Research",
+    "year": 2025,
+    "description": "Published a paper on optimizing transformer inference for edge devices.",
+    "image": "img/ai.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Top of Semester (CGPA 9.6)",
+    "student": "vrishabh gupta",
+    "category": "Academics",
+    "year": 2025,
+    "description": "Secured top marks in semester end examinations.",
+    "image": "img/topper.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Robotics Workshop Winner",
+    "student": "velroy salian",
+    "category": "Research",
+    "year": 2025,
+    "description": "Won best automation project in robotics workshop.",
+    "image": "img/robot.jpg"
+  },
+  {
+    "id": 5,
+    "title": "State-level Chess Runner-up",
+    "student": "hardik rao",
+    "category": "Sports",
+    "year": 2024,
+    "description": "Runner-up at the state-level chess tournament.",
+    "image": "img/semTopper.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Coding Contest Top 10",
+    "student": "prasoon shetty",
+    "category": "Academics",
+    "year": 2024,
+    "description": "Ranked in top 10 at national coding contest.",
+    "image": "img/coding.jpg"
+  }
+  
+]
